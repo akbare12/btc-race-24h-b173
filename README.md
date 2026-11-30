@@ -10,4 +10,4 @@ Bot race BTC 24 jam: sniper washout dengan anchor sejati dan volatilitas dinamis
 
 ## Grade-local
 
-- Grade-local: (diisi setelah grade pertama).
+- Grade-local: +$8,590449, 4 trade, win rate 100%, max DD 0,57%, 0 rejected, fee $0,488335 (2x fees +$8,098565). Commit 43587331ffacfe1971d6b8cadeb9a5d2bb14289b, action_log ff7bf13a.
